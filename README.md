@@ -56,7 +56,7 @@ This command runs the container interactively, removes it after exit, and mounts
 
 | Image version | Java version | Structurizr CLI version | PlantUML version |
 | --- | --- | --- | --- |
-| *unreleased* | 27+35 | v2026.10.26 | v1.2026.8 |
+| *unreleased* | 27.0.1.1_4 | v2026.10.26 | v1.2026.8 |
 | **v20261016.1** | 27+35 | v2026.09.19 | v1.2026.8 |
 | **v20260920.1** | 26.0.2+10 | v2026.09.19 | v1.2026.8 |
 | **v20260719.1** | 26.0.1+8 | v2026.06.28 | v1.2026.6 |
