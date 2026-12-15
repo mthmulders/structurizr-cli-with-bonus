@@ -4,7 +4,7 @@
 #   - about ENTRYPOINT: GitHub Actions recommend using an absolute path for the entrypoint. 
 
 # Builder stage
-FROM eclipse-temurin:27_35-jre-resolute AS builder
+FROM eclipse-temurin:27.0.1.1_4-jre-resolute AS builder
 
 ARG DEBIAN_FRONTEND=noninteractive
 
@@ -30,7 +30,7 @@ RUN plantuml --version && \
     java -version
 
 ### Final image
-FROM eclipse-temurin:27_35-jre-resolute
+FROM eclipse-temurin:27.0.1.1_4-jre-resolute
 
 ARG DEBIAN_FRONTEND=noninteractive
 
